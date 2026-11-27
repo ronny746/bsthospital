@@ -294,8 +294,8 @@ export default function DepartmentDetailPage({ params }: { params: Promise<{ id:
                     className="bg-white rounded-2xl overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 border border-slate-200/90 flex flex-col justify-between group"
                   >
                     <div>
-                      {/* Doctor Photo */}
-                      <a href={docUrl} className="block relative h-60 sm:h-52 md:h-48 bg-gradient-to-b from-slate-100 to-slate-200 overflow-hidden cursor-pointer">
+                      {/* Doctor Photo - Slightly increased height (md:h-56) as requested */}
+                      <a href={docUrl} className="block relative h-64 sm:h-56 md:h-56 lg:h-56 bg-gradient-to-b from-slate-100 to-slate-200 overflow-hidden cursor-pointer">
                         <DoctorAvatar
                           src={doc.image}
                           alt={doc.name}
@@ -306,8 +306,8 @@ export default function DepartmentDetailPage({ params }: { params: Promise<{ id:
                         </div>
                       </a>
 
-                      {/* Doctor Info */}
-                      <div className="p-3.5 sm:p-3.5">
+                      {/* Doctor Info - Tighter padding to eliminate awkward empty gap above buttons */}
+                      <div className="p-3 sm:p-3.5 pb-1 sm:pb-1.5">
                         <a href={docUrl}>
                           <h3 className="text-sm sm:text-base font-black text-[#c83220] hover:text-[#9e1b10] mb-0.5 leading-snug transition-colors truncate">
                             {doc.name}
@@ -322,8 +322,8 @@ export default function DepartmentDetailPage({ params }: { params: Promise<{ id:
                       </div>
                     </div>
 
-                    {/* Action Buttons: Side-by-Side in 1 Row */}
-                    <div className="p-3.5 sm:p-3.5 pt-0 grid grid-cols-2 gap-2">
+                    {/* Action Buttons: Tightly connected to OPD timings (no awkward gap) */}
+                    <div className="px-3 sm:px-3.5 pb-3 sm:pb-3.5 pt-1.5 grid grid-cols-2 gap-2 mt-auto">
                       <a
                         href={docUrl}
                         className="inline-flex items-center justify-center gap-1 w-full py-2 sm:py-1.5 px-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#172a34] font-bold text-[11px] sm:text-xs transition text-center truncate"

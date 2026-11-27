@@ -55,10 +55,10 @@ export default function Home() {
         <ChairmanMessage />
       </FadeIn>
       
-      {/* 2. Medical Specialists & Doctor Directory (Immediately after Chairman Leadership) */}
-      <FadeIn direction="up">
+      {/* 2. Medical Specialists & Doctor Directory (Temporarily commented out per user request) */}
+      {/* <FadeIn direction="up">
         <DoctorDirectory />
-      </FadeIn>
+      </FadeIn> */}
 
       {/* 3. Patient Services */}
       <FadeIn direction="up">

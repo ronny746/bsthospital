@@ -299,12 +299,12 @@ function DoctorsContent() {
                 >
                   <div>
                     {/* Skeleton photo */}
-                    <div className="h-60 sm:h-52 md:h-48 bg-gradient-to-b from-slate-200 to-slate-100 relative">
+                    <div className="h-64 sm:h-56 md:h-56 lg:h-56 bg-gradient-to-b from-slate-200 to-slate-100 relative">
                       <div className="absolute top-2.5 right-2.5 h-4 w-16 bg-slate-300 rounded-full" />
                     </div>
 
                     {/* Skeleton info */}
-                    <div className="p-3.5 sm:p-3.5 space-y-1.5">
+                    <div className="p-3 sm:p-3.5 pb-1 sm:pb-1.5 space-y-1.5">
                       <div className="h-4 w-40 bg-slate-300 rounded" />
                       <div className="h-3 w-32 bg-slate-200 rounded" />
                       <div className="h-6 w-full bg-slate-100 rounded-md mt-1" />
@@ -312,7 +312,7 @@ function DoctorsContent() {
                   </div>
 
                   {/* Skeleton buttons */}
-                  <div className="p-3.5 sm:p-3.5 pt-0 grid grid-cols-2 gap-2">
+                  <div className="px-3 sm:px-3.5 pb-3 sm:pb-3.5 pt-1.5 grid grid-cols-2 gap-2 mt-auto">
                     <div className="h-8 sm:h-7 w-full bg-slate-100 rounded-xl" />
                     <div className="h-8 sm:h-7 w-full bg-slate-200 rounded-xl" />
                   </div>
@@ -381,8 +381,8 @@ function DoctorsContent() {
                           className="bg-white rounded-2xl overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 border border-slate-200/90 flex flex-col justify-between group"
                         >
                           <div>
-                            {/* Doctor Photo - Enhanced height on mobile (h-60), sleek & compact on desktop (md:h-48) */}
-                            <a href={docUrl} className="block relative h-60 sm:h-52 md:h-48 bg-gradient-to-b from-slate-100 to-slate-200 overflow-hidden cursor-pointer">
+                            {/* Doctor Photo - Slightly increased height (md:h-56) as requested */}
+                            <a href={docUrl} className="block relative h-64 sm:h-56 md:h-56 lg:h-56 bg-gradient-to-b from-slate-100 to-slate-200 overflow-hidden cursor-pointer">
                               <DoctorAvatar
                                 src={doc.image}
                                 alt={doc.name}
@@ -393,8 +393,8 @@ function DoctorsContent() {
                               </div>
                             </a>
 
-                            {/* Doctor Info */}
-                            <div className="p-3.5 sm:p-3.5">
+                            {/* Doctor Info - Tighter padding to eliminate awkward empty gap above buttons */}
+                            <div className="p-3 sm:p-3.5 pb-1 sm:pb-1.5">
                               <a href={docUrl}>
                                 <h3 className="text-sm sm:text-base font-black text-[#c83220] hover:text-[#9e1b10] mb-0.5 leading-snug transition-colors truncate">
                                   {doc.name}
@@ -409,8 +409,8 @@ function DoctorsContent() {
                             </div>
                           </div>
 
-                          {/* ACTION BUTTONS: SIDE-BY-SIDE IN 1 ROW TO MINIMIZE CARD HEIGHT */}
-                          <div className="p-3.5 sm:p-3.5 pt-0 grid grid-cols-2 gap-2">
+                          {/* ACTION BUTTONS: TIGHTLY CONNECTED TO OPD TIMINGS (NO AWKWARD GAP) */}
+                          <div className="px-3 sm:px-3.5 pb-3 sm:pb-3.5 pt-1.5 grid grid-cols-2 gap-2 mt-auto">
                             <a
                               href={docUrl}
                               className="inline-flex items-center justify-center gap-1 w-full py-2 sm:py-1.5 px-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#172a34] font-bold text-[11px] sm:text-xs transition text-center truncate"
