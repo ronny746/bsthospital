@@ -5,6 +5,7 @@ import StickyNavbar from '../components/StickyNavbar';
 import FadeIn from '../components/FadeIn';
 import HeroSection from '../components/HeroSection';
 import EmergencyTrauma from '../components/EmergencyTrauma';
+import StatsCounterBar from '../components/StatsCounterBar';
 import ChairmanMessage from '../components/ChairmanMessage';
 import DoctorDirectory from '../components/DoctorDirectory';
 import PatientServices from '../components/PatientServices';
@@ -12,7 +13,7 @@ import CentersOfExcellence from '../components/CentersOfExcellence';
 import HealthPackages from '../components/HealthPackages';
 import Technology from '../components/Technology';
 import GlobalHonors from '../components/GlobalHonors';
-import AcademicsHighlight from '../components/AcademicsHighlight';
+// import AcademicsHighlight from '../components/AcademicsHighlight';
 import FacilitiesGallery from '../components/FacilitiesGallery';
 import Testimonials from '../components/Testimonials';
 import Footer from '../components/Footer';
@@ -50,6 +51,9 @@ export default function Home() {
       </div>
 
       {/* Subsequent Content Layers - Revealed upon scrolling */}
+      {/* 0. Stats Counter Bar (650+ Beds, 20+ Specialities, etc. per Figma) */}
+      <StatsCounterBar />
+
       {/* 1. Chairman Message (Vision & Leadership) */}
       <FadeIn direction="left">
         <ChairmanMessage />
@@ -70,7 +74,7 @@ export default function Home() {
         <CentersOfExcellence />
       </FadeIn>
 
-      {/* 5. Health Packages */}
+      {/* 5. Preventive Health Checkup */}
       <FadeIn direction="up">
         <HealthPackages />
       </FadeIn>
@@ -85,10 +89,10 @@ export default function Home() {
         <GlobalHonors />
       </FadeIn>
       
-      {/* 8. Academics Highlight */}
-      <FadeIn direction="left">
+      {/* 8. Academics Highlight - Removed per user request */}
+      {/* <FadeIn direction="left">
         <AcademicsHighlight />
-      </FadeIn>
+      </FadeIn> */}
       
       <FadeIn direction="up">
         <FacilitiesGallery />

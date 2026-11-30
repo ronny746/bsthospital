@@ -28,7 +28,7 @@ export default function GlobalHonors() {
 
   return (
     <section className="py-12 sm:py-16 bg-white border-y border-slate-200/80">
-      <div className="w-full max-w-7xl 2xl:max-w-[1600px] min-[1900px]:max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 space-y-6">
+      <div className="w-full max-w-[96%] xl:max-w-[95%] 2xl:max-w-[1760px] mx-auto px-2 sm:px-4 lg:px-6 space-y-6">
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-2 border-b border-slate-200 pb-3">
           <div>
             <span className="text-[#c83220] font-black text-[10px] sm:text-xs uppercase tracking-wider block">

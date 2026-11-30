@@ -102,7 +102,7 @@ export default function HealthPackages() {
   const packages: HealthPackage[] = [
     {
       id: 'basic',
-      name: 'Basic Health Package',
+      name: 'Basic Health Checkup',
       subtitle: 'Essential Health Screening for Adults',
       price: '₹499',
       originalPrice: '₹1,200',
@@ -125,7 +125,7 @@ export default function HealthPackages() {
     },
     {
       id: 'executive',
-      name: 'Executive Health Package',
+      name: 'Executive Health Checkup',
       subtitle: 'Complete Master Health Screening',
       price: '₹1,999',
       originalPrice: '₹5,000',
@@ -149,7 +149,7 @@ export default function HealthPackages() {
     },
     {
       id: 'cardiac',
-      name: 'Cardiac Care Package',
+      name: 'Cardiac Care Checkup',
       subtitle: 'Advanced Heart Health & Vascular Audit',
       price: '₹1,099',
       originalPrice: '₹2,800',
@@ -171,7 +171,7 @@ export default function HealthPackages() {
     },
     {
       id: 'senior',
-      name: 'Comprehensive / Senior Citizen Package',
+      name: 'Comprehensive / Senior Citizen Checkup',
       subtitle: 'Tailored Geriatric & Full-Body Care',
       price: '₹1,999',
       originalPrice: '₹4,500',
@@ -194,7 +194,7 @@ export default function HealthPackages() {
     },
     {
       id: 'diabetes',
-      name: 'Diabetes Care Package',
+      name: 'Diabetes Care Checkup',
       subtitle: 'Glycemic Control & Vital Organ Protection',
       price: '₹699',
       originalPrice: '₹1,800',
@@ -217,7 +217,7 @@ export default function HealthPackages() {
     },
     {
       id: 'kidney',
-      name: 'Kidney Health Package',
+      name: 'Kidney Health Checkup',
       subtitle: 'Advanced Renal Profile & Microalbumin Screening',
       price: '₹999',
       originalPrice: '₹2,200',
@@ -239,7 +239,7 @@ export default function HealthPackages() {
     },
     {
       id: 'liver',
-      name: 'Liver Health Package',
+      name: 'Liver Health Checkup',
       subtitle: 'Hepatic Function & Viral Marker Screening',
       price: '₹699',
       originalPrice: '₹1,800',
@@ -261,7 +261,7 @@ export default function HealthPackages() {
     },
     {
       id: 'thyroid',
-      name: 'Thyroid Care Package',
+      name: 'Thyroid Care Checkup',
       subtitle: 'Complete Thyroid Hormone Assessment',
       price: '₹499',
       originalPrice: '₹1,200',
@@ -288,7 +288,7 @@ export default function HealthPackages() {
 
   return (
     <section className="py-12 sm:py-20 bg-slate-50 border-t border-slate-200" id="packages">
-      <div className="w-full max-w-7xl 2xl:max-w-[1600px] min-[1900px]:max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
+      <div className="w-full max-w-[96%] xl:max-w-[95%] 2xl:max-w-[1760px] mx-auto px-2 sm:px-4 lg:px-6">
         
         {/* Header Title */}
         <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-12">
@@ -296,10 +296,10 @@ export default function HealthPackages() {
             PREVENTIVE HEALTHCARE &amp; DIAGNOSTICS
           </span>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-black text-[#172a34] leading-tight mb-3">
-            Preventive Health Checkup Packages
+            Preventive Health Checkup
           </h2>
           <p className="text-slate-600 text-xs sm:text-base leading-relaxed">
-            Early detection saves lives. Dr. B. S. Tomar Hospital offers comprehensive, physician-curated health checkup packages with accurate diagnostics, same-day reports, and expert doctor consultations.
+            Early detection saves lives. Dr. B. S. Tomar Hospital offers comprehensive, physician-curated health checkups with accurate diagnostics, same-day reports, and expert doctor consultations.
           </p>
 
           {/* Filter Tabs */}
@@ -312,7 +312,7 @@ export default function HealthPackages() {
                   : 'bg-white text-slate-600 hover:bg-slate-100 border border-slate-200'
               }`}
             >
-              All Packages ({packages.length})
+              All Health Checkups ({packages.length})
             </button>
             <button
               onClick={() => setActiveTab('general')}
@@ -428,7 +428,7 @@ export default function HealthPackages() {
             <span className="text-3xl sm:text-4xl">🏥</span>
             <div>
               <h4 className="text-base sm:text-lg font-black">
-                Need a Customized Corporate or Family Health Package?
+                Need a Customized Corporate or Family Health Checkup?
               </h4>
               <p className="text-xs text-slate-300">
                 Dr. B. S. Tomar Hospital provides tailored health audits for corporate employees, senior citizens, and insurance policyholders.

@@ -8,7 +8,7 @@ export default function PatientServices() {
 
   return (
     <section className="py-8 sm:py-14 bg-primary text-white">
-      <div className="container mx-auto px-3 sm:px-6">
+      <div className="w-full max-w-[96%] xl:max-w-[95%] 2xl:max-w-[1760px] mx-auto px-2 sm:px-4 lg:px-6">
         <div className="flex flex-col md:flex-row justify-between items-center mb-5 sm:mb-10 text-center md:text-left">
           <div>
             <h2 className="text-lg sm:text-2xl md:text-3xl font-black mb-1 sm:mb-2">Patient Services & Support</h2>
