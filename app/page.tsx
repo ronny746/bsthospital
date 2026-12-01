@@ -13,6 +13,7 @@ import CentersOfExcellence from '../components/CentersOfExcellence';
 import HealthPackages from '../components/HealthPackages';
 import Technology from '../components/Technology';
 import GlobalHonors from '../components/GlobalHonors';
+import AdvancedHealthcare from '../components/AdvancedHealthcare';
 // import AcademicsHighlight from '../components/AcademicsHighlight';
 import FacilitiesGallery from '../components/FacilitiesGallery';
 import Testimonials from '../components/Testimonials';
@@ -89,7 +90,12 @@ export default function Home() {
         <GlobalHonors />
       </FadeIn>
       
-      {/* 8. Academics Highlight - Removed per user request */}
+      {/* 8. Advanced Healthcare & Global Standards (Figma Section) */}
+      <FadeIn direction="up">
+        <AdvancedHealthcare />
+      </FadeIn>
+
+      {/* Academics Highlight - Removed per user request */}
       {/* <FadeIn direction="left">
         <AcademicsHighlight />
       </FadeIn> */}
