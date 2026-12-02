@@ -11,27 +11,19 @@ export default function AdvancedHealthcare() {
   ];
 
   return (
-    <section className="py-12 sm:py-16 md:py-20 bg-[#f8fafc] relative overflow-hidden border-b border-slate-200/80">
-      {/* Subtle World Map SVG Background Watermark */}
+    <section
+      className="py-12 sm:py-16 md:py-20 bg-[#f6f8fa] relative overflow-hidden border-b border-slate-200/80"
+    >
+      {/* Global Network Globe Background Image */}
       <div
-        className="absolute inset-0 pointer-events-none opacity-[0.045] flex items-center justify-end"
+        className="absolute inset-0 pointer-events-none select-none"
         aria-hidden="true"
       >
-        <svg
-          viewBox="0 0 1000 500"
-          className="w-full max-w-5xl h-auto text-slate-600 translate-x-12"
-          fill="currentColor"
-        >
-          {/* Stylized world continents / network arcs silhouette */}
-          <path d="M165,95 Q200,70 245,88 T305,120 Q320,145 280,165 T220,185 Q180,175 155,140 Z" />
-          <path d="M235,215 Q265,205 285,245 T275,335 Q250,395 230,370 T215,280 Z" />
-          <path d="M440,75 Q520,55 615,75 T765,105 Q845,125 830,175 T730,210 Q645,220 570,195 T455,150 Z" />
-          <path d="M465,195 Q525,180 565,220 T555,315 Q520,370 485,345 T455,255 Z" />
-          <path d="M645,200 Q720,195 765,245 T735,305 Q685,310 645,260 Z" />
-          <path d="M775,305 Q835,295 865,345 T825,405 Q775,395 765,345 Z" />
-          <circle cx="500" cy="250" r="220" fill="none" stroke="currentColor" strokeWidth="1" strokeDasharray="6 6" />
-          <ellipse cx="500" cy="250" rx="340" ry="130" fill="none" stroke="currentColor" strokeWidth="1" strokeDasharray="4 8" />
-        </svg>
+        <img
+          src="/images/global-network-bg.jpg"
+          alt=""
+          className="w-full h-full object-cover object-right-bottom opacity-95"
+        />
       </div>
 
       <div className="w-full max-w-[96%] xl:max-w-[95%] 2xl:max-w-[1760px] mx-auto px-2 sm:px-4 lg:px-6 relative z-10">
@@ -83,6 +75,8 @@ export default function AdvancedHealthcare() {
             <h2 className="text-2xl sm:text-3xl md:text-4xl xl:text-[42px] font-black text-[#111827] leading-[1.15] tracking-tight">
               Bringing Excellence in Healthcare Closer to Every Life
             </h2>
+
+            <div className="w-16 h-[3px] bg-[#c83220] rounded-full"></div>
 
             <p className="text-slate-600 text-xs sm:text-sm md:text-base leading-relaxed font-normal">
               Dr. B. S. Tomar Institute of Medical Sciences &amp; Research is committed to advancing healthcare through modern medical technology, clinical expertise and compassionate patient care. With a focus on quality, innovation and international healthcare practices, we strive to deliver comprehensive medical services that prioritise patient safety, clinical excellence and better health outcomes.
